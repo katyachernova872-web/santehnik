@@ -624,3 +624,17 @@ if (typeof setLanguage === 'function') {
     prevSetLang(lang);
   };
 }
+Object.assign(TRANSLATIONS.uk, {
+  hmLabel: 'Швидкий чат з майстром:'
+});
+
+Object.assign(TRANSLATIONS.ru, {
+  hmLabel: 'Быстрый чат с мастером:'
+});
+Object.assign(TRANSLATIONS.uk, {
+  hmLabel: 'Швидкий чат з майстром:'
+});
+
+Object.assign(TRANSLATIONS.ru, {
+  hmLabel: 'Быстрый чат с мастером:'
+});
