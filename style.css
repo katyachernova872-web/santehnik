@@ -528,7 +528,7 @@ header {
   background: #fef2f2;
   color: #b91c1c;
 }
-
+ 
 /* Секции */
 section.section {
   padding: 56px 0;
@@ -956,319 +956,8 @@ footer {
   cursor: pointer;
   color: var(--muted);
 }
-.header-inner {
-  gap: 20px;
-}
 
-.logo {
-  flex-shrink: 0;
-  min-width: max-content;
-}
-
-.nav-desktop {
-  display: none;
-  align-items: center;
-  gap: 16px;
-  font-size: 13px;
-  white-space: nowrap;
-}
-
-@media (min-width: 1180px) {
-  .nav-desktop {
-    display: flex;
-  }
-  .burger-btn {
-    display: none;
-  }
-}
-/* ==========================================
-   ВИДЖЕТ ОБРАТНОГО ЗВОНКА (ПРАВЫЙ НИЖНИЙ УГОЛ)
-   ========================================== */
-.callback-fab {
-  position: fixed;
-  right: 22px;
-  bottom: 24px;
-  z-index: 45;
-  width: 60px;
-  height: 60px;
-  border-radius: 50%;
-  border: none;
-  background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
-  color: #ffffff;
-  font-size: 26px;
-  cursor: pointer;
-  box-shadow: 0 10px 25px rgba(234, 88, 12, 0.45);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: transform 0.2s ease;
-}
-
-.callback-fab:hover {
-  transform: scale(1.08);
-}
-
-/* На телефонах поднимаем выше нижней панели */
-@media (max-width: 639px) {
-  .callback-fab {
-    right: 16px;
-    bottom: 72px;
-    width: 54px;
-    height: 54px;
-    font-size: 22px;
-  }
-}
-
-.callback-pulse {
-  position: absolute;
-  inset: -6px;
-  border-radius: 50%;
-  border: 2px solid #ea580c;
-  animation: cbPulse 2s infinite;
-  pointer-events: none;
-}
-
-.callback-icon {
-  animation: cbRing 2.5s infinite;
-  display: inline-block;
-}
-
-@keyframes cbPulse {
-  0% {
-    transform: scale(0.95);
-    opacity: 0.8;
-  }
-  70% {
-    transform: scale(1.35);
-    opacity: 0;
-  }
-  100% {
-    transform: scale(1.35);
-    opacity: 0;
-  }
-}
-
-@keyframes cbRing {
-  0%, 100% { transform: rotate(0deg); }
-  10%, 30% { transform: rotate(-14deg); }
-  20%, 40% { transform: rotate(14deg); }
-  50% { transform: rotate(0deg); }
-}
-
-.callback-popover {
-  position: fixed;
-  right: 22px;
-  bottom: 96px;
-  z-index: 46;
-  width: 320px;
-  max-width: calc(100vw - 32px);
-  background: #ffffff;
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: 20px;
-  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.22);
-  display: none;
-}
-
-.callback-popover.open {
-  display: block;
-}
-
-@media (max-width: 639px) {
-  .callback-popover {
-    right: 16px;
-    bottom: 136px;
-  }
-}
-
-.callback-close {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  width: 28px;
-  height: 28px;
-  border: none;
-  border-radius: 8px;
-  background: #f1f5f9;
-  color: var(--muted);
-  cursor: pointer;
-  font-size: 14px;
-}
-
-.callback-title {
-  font-size: 17px;
-  font-weight: 800;
-  color: var(--dark);
-  padding-right: 24px;
-}
-
-.callback-sub {
-  font-size: 12px;
-  color: var(--muted);
-  margin: 6px 0 14px;
-  line-height: 1.4;
-}
-/* ==========================================
-   ИСПРАВЛЕНИЕ МОБИЛЬНОЙ ВЕРСИИ (ДО 640PX)
-   ========================================== */
-html,
-body {
-  max-width: 100%;
-  overflow-x: hidden;
-}
-
-@media (max-width: 639px) {
-  .header-inner {
-    height: 62px;
-    gap: 8px;
-  }
-
-  .logo {
-    min-width: 0;
-    flex-shrink: 1;
-    gap: 8px;
-  }
-
-  .logo-icon {
-    width: 36px;
-    height: 36px;
-    border-radius: 9px;
-  }
-
-  .logo-title {
-    font-size: 15px;
-  }
-
-  /* Прячем бейдж и подзаголовок в шапке на узких телефонах, чтобы не теснить кнопки */
-  .badge-exp,
-  .logo-sub {
-    display: none;
-  }
-
-  /* В верхней шапке на телефоне прячем дублирующую кнопку (она есть внизу экрана) */
-  .header-actions .btn-primary {
-    display: none;
-  }
-
-  .header-actions {
-    gap: 6px;
-  }
-
-  .lang-btn {
-    padding: 5px 7px;
-    font-size: 11px;
-  }
-
-  .burger-btn {
-    padding: 6px 10px;
-    font-size: 17px;
-  }
-
-  /* Компактные отступы в блоках и карточках */
-  .hero {
-    padding: 28px 0 40px;
-  }
-
-  .hero h1 {
-    font-size: 24px;
-  }
-
-  .form-card,
-  .service-card,
-  .areas-box {
-    padding: 18px;
-  }
-
-  .price-list li {
-    flex-wrap: wrap;
-    gap: 4px;
-  }
-
-  .diag-result-box {
-    padding: 18px;
-  }
-}
-/* ==========================================
-   ПАНЕЛЬ МЕССЕНДЖЕРОВ НАД ФОРМОЙ В HERO
-   ========================================== */
-.hero-right {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.hero-messengers {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  backdrop-filter: blur(8px);
-  border-radius: 14px;
-  padding: 10px 14px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
-
-.hm-label {
-  font-size: 12px;
-  font-weight: 700;
-  color: #e2e8f0;
-}
-
-.hm-links {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.hm-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 6px 10px;
-  border-radius: 9px;
-  font-size: 12px;
-  font-weight: 700;
-  color: #ffffff !important;
-  transition: transform 0.18s ease, opacity 0.18s ease;
-}
-
-.hm-btn:hover {
-  transform: translateY(-2px);
-  opacity: 0.92;
-}
-
-.hm-btn svg {
-  width: 15px;
-  height: 15px;
-  flex-shrink: 0;
-}
-
-.hm-viber {
-  background: #7360f2;
-}
-
-.hm-tg {
-  background: #24a1de;
-}
-
-.hm-ig {
-  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-}
-
-@media (max-width: 420px) {
-  .hm-btn span {
-    display: none;
-  }
-  .hm-btn {
-    padding: 8px;
-  }
-  .hm-btn svg {
-    width: 18px;
-    height: 18px;
-  }
-}
+/* Панель мессенджеров над формой */
 .hero-right {
   display: flex;
   flex-direction: column;
@@ -1328,4 +1017,118 @@ body {
 
 .hm-tg {
   background: #24a1de;
+}
+
+/* Виджет обратного звонка */
+.callback-fab {
+  position: fixed;
+  right: 22px;
+  bottom: 24px;
+  z-index: 45;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
+  color: #ffffff;
+  font-size: 26px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(234, 88, 12, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.callback-popover {
+  position: fixed;
+  right: 22px;
+  bottom: 96px;
+  z-index: 46;
+  width: 320px;
+  max-width: calc(100vw - 32px);
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.22);
+  display: none;
+}
+
+.callback-popover.open {
+  display: block;
+}
+
+.callback-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 8px;
+  background: #f1f5f9;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.callback-title {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--dark);
+}
+
+.callback-sub {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 6px 0 14px;
+}
+
+/* Адаптация шапки и мобильной версии */
+.header-inner {
+  gap: 16px;
+}
+
+.logo {
+  flex-shrink: 0;
+  min-width: max-content;
+}
+
+@media (min-width: 1180px) {
+  .nav-desktop {
+    display: flex;
+    gap: 16px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .burger-btn {
+    display: none;
+  }
+}
+
+@media (max-width: 639px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+  .logo {
+    min-width: 0;
+    flex-shrink: 1;
+  }
+  .badge-exp,
+  .logo-sub,
+  .header-actions .btn-primary {
+    display: none;
+  }
+  .callback-fab {
+    right: 16px;
+    bottom: 72px;
+    width: 52px;
+    height: 52px;
+    font-size: 22px;
+  }
+  .callback-popover {
+    right: 16px;
+    bottom: 134px;
+  }
 }
