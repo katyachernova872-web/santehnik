@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Сантехнічні та опалювальні роботи з 2007 року: труби, крани, бойлери, каналізація, водопровід, опалення, свердловини, непрямі бойлери до 500 л та твердопаливні котли." />
+  <title>СантехМайстер — Сантехроботи, опалення, котли та бойлери з 2007 року</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m-6-6l6 6 6-6M5 8h14" />
+          </svg>
+        </div>
+        <div>
+          <div class="logo-title">
+            <span data-i18n="brandName">СантехМайстер</span>
+            <span class="badge-exp" data-i18n="sinceBadge">З 2007 року</span>
+          </div>
+          <div class="logo-sub" data-i18n="brandSub">Водопровід, опалення, бойлери та котли</div>
+        </div>
+      </a>
+
+      <nav class="nav-desktop">
+        <a href="#services" data-i18n="navServices">Послуги та ціни</a>
+        <a href="#trust" data-i18n="navTrust">Досвід та гарантії</a>
+        <a href="#areas" data-i18n="navAreas">Райони виїзду</a>
+        <a href="#contacts" data-i18n="navContacts">Контакти</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Вибір мови">
+          <button type="button" class="lang-btn active" data-lang="uk" onclick="setLanguage('uk')">UA</button>
+          <button type="button" class="lang-btn" data-lang="ru" onclick="setLanguage('ru')">RU</button>
+        </div>
+
+        <a href="tel:+380678345293" class="phone-link">📞 +38 (067) 834-52-93</a>
+        <button type="button" class="btn btn-primary" onclick="openQuoteModal()" data-i18n="btnCallMaster">Викликати майстра</button>
+        <button type="button" class="burger-btn" onclick="toggleMobileMenu()" aria-label="Меню">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="#services" onclick="toggleMobileMenu()" data-i18n="navServices">Послуги та ціни</a>
+      <a href="#trust" onclick="toggleMobileMenu()" data-i18n="navTrust">Досвід та гарантії</a>
+      <a href="#areas" onclick="toggleMobileMenu()" data-i18n="navAreas">Райони виїзду</a>
+      <a href="#contacts" onclick="toggleMobileMenu()" data-i18n="navContacts">Контакти</a>
+      <a href="tel:+380000000000" class="mobile-phone-link">📞 +38 (0XX) XXX-XX-XX</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-pill">
+          <span data-i18n="heroPill1">Працюємо з 2007 року</span> • <span data-i18n="heroPill2">19+ років практики у сантехніці та опаленні</span>
+        </div>
+        <h1 data-i18n="heroTitle">Сантехроботи, водопровід, бойлери та опалення під ключ</h1>
+        <p class="hero-desc" data-i18n="heroDesc">
+          Монтаж, ремонт та обслуговування внутрішніх і зовнішніх інженерних систем: від заміни кранів та чищення бойлерів до обв'язки твердопаливних котлів, непрямих бойлерів до 500 л та робіт зі свердловинами.
+        </p>
+
+        <div class="hero-features">
+          <div class="hero-feat-card">
+            <div class="hero-feat-title" data-i18n="feat1Title">Чесний кошторис</div>
+            <div class="hero-feat-text" data-i18n="feat1Text">Орієнтири «від ... грн» та точний розрахунок після огляду або фото</div>
+          </div>
+          <div class="hero-feat-card">
+            <div class="hero-feat-title" data-i18n="feat2Title">Акуратний монтаж</div>
+            <div class="hero-feat-text" data-i18n="feat2Text">Надійні вузли, опресування системи, порядок після робіт</div>
+          </div>
+          <div class="hero-feat-card">
+            <div class="hero-feat-title" data-i18n="feat3Title">Гарантія на роботи</div>
+            <div class="hero-feat-text" data-i18n="feat3Text">Досвід з 2007 року у квартирах, офісах та приватних будинках</div>
+          </div>
+        </div>
+
+        <div class="hero-btns">
+          <a href="#services" class="btn btn-white" data-i18n="btnPrices">Дивитись послуги та ціни</a>
+          <button type="button" class="btn btn-accent" onclick="openQuoteModal()" data-i18n="btnCalc">Розрахувати вартість</button>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <div class="form-card-head">
+          <div>
+            <h2 data-i18n="formTitle">Швидкий виклик майстра</h2>
+            <p data-i18n="formSub">Передзвонимо за 10 хвилин та зорієнтуємо за ціною</p>
+          </div>
+          <span class="status-online"><span class="dot-green"></span> <span data-i18n="statusOnline">На зв'язку</span></span>
+        </div>
+
+        <form class="tg-lead-form" data-source="Форма на першому екрані">
+          <div class="form-group">
+            <label data-i18n="labelName">Ваше ім'я</label>
+            <input type="text" name="name" class="form-control" data-i18n-placeholder="phName" placeholder="Наприклад: Олександр" />
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="labelPhone">Телефон *</label>
+            <input type="tel" name="phone" class="form-control" required placeholder="+38 (0__) ___-__-__" />
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="labelTask">Що потрібно зробити?</label>
+            <select name="service" class="form-control">
+              <option value="Дрібний ремонт (крани, сифони, протікання)" data-i18n="opt1">Дрібний ремонт (крани, сифони, протікання)</option>
+              <option value="Бойлер (встановлення, чищення, ремонт)" data-i18n="opt2">Бойлер (встановлення, чищення, ремонт)</option>
+              <option value="Водопровід та каналізація" data-i18n="opt3">Водопровід та каналізація</option>
+              <option value="Опалення, тепла підлога, радіатори" data-i18n="opt4">Опалення, тепла підлога, радіатори</option>
+              <option value="Твердопаливний котел / бойлер до 500 л" data-i18n="opt5">Твердопаливний котел / непрямий бойлер</option>
+              <option value="Свердловина, насос, автоматика" data-i18n="opt6">Свердловина, насос, автоматика</option>
+              <option value="Інше завдання / потрібна консультація" data-i18n="opt7">Інше завдання / потрібна консультація</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary form-submit" data-i18n="btnSendTg">Надіслати заявку в Telegram →</button>
+          <p class="form-status"></p>
+          <p class="form-note" data-i18n="formNote">Без спаму. Консультація телефоном — безкоштовно.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <span class="section-tag" data-i18n="srvTag">Прайс-лист та напрямки</span>
+      <h2 class="section-title" data-i18n="srvTitle">Виконуємо всі види сантехнічних та опалювальних робіт</h2>
+      <p class="section-sub" data-i18n="srvSub">
+        Працюємо з поліпропіленом, металопластиком, зшитим поліетиленом (REHAU, Kan-therm), міддю та сталлю. Допомагаємо з підбором та закупівлею перевірених матеріалів.
+      </p>
+
+      <div class="filters">
+        <button type="button" class="filter-btn active" onclick="filterServices('all', this)" data-i18n="fltAll">Усі послуги</button>
+        <button type="button" class="filter-btn" onclick="filterServices('plumbing', this)" data-i18n="fltPlumbing">Водопровід та крани</button>
+        <button type="button" class="filter-btn" onclick="filterServices('boilers', this)" data-i18n="fltBoilers">Бойлери (до 500 л)</button>
+        <button type="button" class="filter-btn" onclick="filterServices('heating', this)" data-i18n="fltHeating">Опалення та котли</button>
+        <button type="button" class="filter-btn" onclick="filterServices('wells', this)" data-i18n="fltWells">Свердловини та каналізація</button>
+      </div>
+
+      <div class="services-grid">     <div class="service-card" data-category="plumbing">
+          <div>
+            <div class="service-emoji">🚰</div>
+            <h3 data-i18n="c1Title">Сантехніка, труби та крани</h3>
+            <p data-i18n="c1Desc">Оперативний ремонт та заміна сантехприладів у квартирі або будинку.</p>
+            <ul class="price-list">
+              <li><span data-i18n="c1i1">Заміна змішувача, крана, сифона</span><span class="price-val" data-i18n="p400">від 400 грн</span></li>
+              <li><span data-i18n="c1i2">Встановлення унітаза, інсталяції, ванни</span><span class="price-val" data-i18n="p900">від 900 грн</span></li>
+              <li><span data-i18n="c1i3">Розведення труб водопроводу (точка)</span><span class="price-val" data-i18n="p700">від 700 грн</span></li>
+            </ul>
+          </div>
+          <button type="button" class="btn card-btn" onclick="openQuoteModalByKey('c1Title')" data-i18n="btnOrderCalc">Замовити розрахунок</button>
+        </div>
+
+        <div class="service-card" data-category="boilers">
+          <div>
+            <div class="service-emoji">⚡</div>
+            <h3 data-i18n="c2Title">Електричні бойлери</h3>
+            <p data-i18n="c2Desc">Повне обслуговування, монтаж та відновлення водонагрівачів.</p>
+            <ul class="price-list">
+              <li><span data-i18n="c2i1">Чищення від накипу + заміна анода</span><span class="price-val" data-i18n="p750">від 750 грн</span></li>
+              <li><span data-i18n="c2i2">Заміна ТЕНа, термостата, клапана</span><span class="price-val" data-i18n="p600">від 600 грн</span></li>
+              <li><span data-i18n="c2i3">Встановлення та підключення бойлера</span><span class="price-val" data-i18n="p1100">від 1100 грн</span></li>
+            </ul>
+          </div>
+          <button type="button" class="btn card-btn" onclick="openQuoteModalByKey('c2Title')" data-i18n="btnOrderCalc">Замовити розрахунок</button>
+        </div>
+
+        <div class="service-card" data-category="boilers heating">
+          <div>
+            <div class="service-emoji">🛢️</div>
+            <h3 data-i18n="c3Title">Непрямі бойлери до 500 л</h3>
+            <p data-i18n="c3Desc">Професійна обв'язка бойлерів непрямого нагріву для приватних будинків.</p>
+            <ul class="price-list">
+              <li><span data-i18n="c3i1">Обв'язка з рециркуляцією ГВП</span><span class="price-val" data-i18n="p3500">від 3500 грн</span></li>
+              <li><span data-i18n="c3i2">Монтаж групи безпеки та РБ</span><span class="price-val" data-i18n="p1200">від 1200 грн</span></li>
+              <li><span data-i18n="c3i3">Сервіс та промивання теплообмінника</span><span class="price-val" data-i18n="p1500">від 1500 грн</span></li>
+            </ul>
+          </div>
+          <button type="button" class="btn card-btn" onclick="openQuoteModalByKey('c3Title')" data-i18n="btnOrderCalc">Замовити розрахунок</button>
+        </div>
+
+        <div class="service-card" data-category="heating">
+          <div>
+            <div class="service-emoji">🔥</div>
+            <h3 data-i18n="c4Title">Твердопаливні котли</h3>
+            <p data-i18n="c4Desc">Безпечна обв'язка котлів на дровах/пелетах із захистом від перегріву.</p>
+            <ul class="price-list">
+              <li><span data-i18n="c4i1">Обв'язка ТП-котла (мідь / сталь / ППР)</span><span class="price-val" data-i18n="p5500">від 5500 грн</span></li>
+              <li><span data-i18n="c4i2">Встановлення теплоакумулятора (буфера)</span><span class="price-val" data-i18n="p3000">від 3000 грн</span></li>
+              <li><span data-i18n="c4i3">Монтаж триходового клапана та насоса</span><span class="price-val" data-i18n="p1400">від 1400 грн</span></li>
+            </ul>
+          </div>
+          <button type="button" class="btn card-btn" onclick="openQuoteModalByKey('c4Title')" data-i18n="btnOrderCalc">Замовити розрахунок</button>
+        </div>
+
+        <div class="service-card" data-category="heating">
+          <div>
+            <div class="service-emoji">🌡️</div>
+            <h3 data-i18n="c5Title">Опалення та тепла підлога</h3>
+            <p data-i18n="c5Desc">Проєктування та монтаж систем опалення для квартир і будинків.</p>
+            <ul class="price-list">
+              <li><span data-i18n="c5i1">Монтаж та заміна радіаторів</span><span class="price-val" data-i18n="p950">від 950 грн</span></li>
+              <li><span data-i18n="c5i2">Укладання водяної теплої підлоги (м²)</span><span class="price-val" data-i18n="p350">від 350 грн</span></li>
+              <li><span data-i18n="c5i3">Збірка колекторної шафи</span><span class="price-val" data-i18n="p2200">від 2200 грн</span></li>
+            </ul>
+          </div>
+          <button type="button" class="btn card-btn" onclick="openQuoteModalByKey('c5Title')" data-i18n="btnOrderCalc">Замовити розрахунок</button>
+        </div>
+
+        <div class="service-card" data-category="wells plumbing">
+          <div>
+            <div class="service-emoji">💧</div>
+            <h3 data-i18n="c6Title">Свердловини та каналізація</h3>
+            <p data-i18n="c6Desc">Автономне водопостачання ділянки та зовнішні мережі каналізації.</p>
+            <ul class="price-list">
+              <li><span data-i18n="c6i1">Обв'язка свердлЭя гідроакумулятора та реле</span><span class="price-val" data-i18n="p800">від 800 грн</span></li>
+              <li><span data-i18n="c6i3">Прокладання внутрішньої/зовнішньої каналізації</span><span class="price-val" data-i18n="p450m">від 450 грн/м</span></li>
+            </ul>
+          </div>
+          <button type="button" class="btn card-btn" onclick="openQuoteModalByKey('c6Title')" data-i18n="btnOrderCalc">Замовити розрахунок</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <section id="trust" class="section trust-section">
+    <div class="container trust-grid">
+      <div>
+        <span class="section-tag" data-i18n="trTag">Чому нам довіряють</span>
+        <h2 class="section-title" data-i18n="trTitle">Інженерний підхід з 2007 року — робимо один раз і на десятиліття</h2>
+        <p class="section-sub" data-i18n="trSub">
+          За понад 19 років роботи ми зібрали сотні котелень, встановили тисячі бойлерів та усунули десятки складних аварій. Знаємо всі тонкощі гідравліки, безпеки твердопаливних котлів та автоматики свердловин.
+        </p>
+        <div class="stats-row">
+          <div class="stat-box">
+            <div class="stat-num" data-i18n="st1Num">19+ років</div>
+            <div class="stat-label" data-i18n="st1Lbl">безперервної практики з 2007 року</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num" data-i18n="st2Num">До 500 л</div>
+            <div class="stat-label" data-i18n="st2Lbl">досвід обв'язки складних непрямих бойлерів</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="steps-list">
+        <div class="step-item">
+          <div class="step-num">1</div>
+          <div>
+            <h3 data-i18n="step1Title">Оцінка по фото або виїзд на об'єкт</h3>
+            <p data-i18n="step1Text">Можете надіслати фото вузла в Telegram або Viber — одразу назвемо орієнтовну вартість та список деталей.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">2</div>
+          <div>
+            <h3 data-i18n="step2Title">Допомога із закупівлею матеріалів без націнок</h3>
+            <p data-i18n="step2Text">Підберемо якісну арматуру, труби та автоматику зі знижкою в перевірених магазинах, надамо чеки.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">3</div>
+          <div>
+            <h3 data-i18n="step3Title">Обов'язковий запуск та перевірка під тиском</h3>
+            <p data-i18n="step3Text">Здаємо роботу лише після опресування, налаштування автоматики та прибирання робочого місця.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas" class="section">
+    <div class="container">
+      <div class="areas-box">
+        <h2 data-i18n="arTitle">Виїжджаємо по всьому Дніпру та передмістю</h2>
+        <p data-i18n="arSub">Оперативний виїзд у день звернення. Працюємо у квартирах, приватному секторі, таунхаусах та комерційних приміщеннях.</p>
+        <div class="areas-tags">
+          <span class="area-tag" data-i18n="ar1">Соборний район</span>
+          <span class="area-tag" data-i18n="ar2">Центральний та Шевченківський</span>
+          <span class="area-tag" data-i18n="ar3">Індустріальний та АНД</span>
+          <span class="area-tag" data-i18n="ar4">Новокодацький та Чечелівський</span>
+          <span class="area-tag" data-i18n="ar5">Самарський район</span>
+          <span class="area-tag" data-i18n="ar6">Підгородне, Слобожанське, Обухівка</span>
+          <span class="area-tag" data-i18n="ar7">Новоолександрівка, Братське, Старі Кодаки</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contacts">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title" data-i18n="ftBrand">СантехМайстер (з 2007 року)</div>
+          <p class="footer-muted" data-i18n="ftDesc">Професійні сантехнічні та опалювальні роботи будь-якої складності. Без посередників.</p>
+        </div>
+        <div>
+          <div class="footer-title" data-i18n="ftScheduleTitle">Графік роботи</div>
+          <p class="footer-text" data-i18n="ftSchedule">Щодня: з 08:00 до 20:00</p>
+          <p class="footer-muted mt-4" data-i18n="ftEmergency">Аварійні виїзди — за домовленістю</p>
+        </div>
+        <div>
+          <div class="footer-title" data-i18n="ftContactTitle">Прямий зв'язок з майстром</div>
+          <a href="tel:+380000000000" class="footer-phone">+38 (0XX) XXX-XX-XX</a>
+          <div class="footer-btns">
+            <a href="https://t.me" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-i18n="ftWriteTg">Написати в Telegram</a>
+            <button type="button" class="btn btn-accent btn-sm" onclick="openQuoteModal()" data-i18n="ftLeaveReq">Залишити заявку</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="ftCopy">© 2007–2026 СантехМайстер. Усі права захищено.</span>
+        <span data-i18n="ftDisclaimer">Ціни на сайті мають ознайомчий характер.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bottom-bar">
+    <a href="tel:+380000000000" class="btn btn-light" data-i18n="mobCall">📞 Зателефонувати</a>
+    <button type="button" class="btn btn-primary" onclick="openQuoteModal()" data-i18n="mobMaster">✉️ Викликати майстра</button>
+  </div>
+
+  <div id="quoteModal" class="modal-overlay">
+    <div class="modal-box">
+      <button type="button" class="modal-close" onclick="closeQuoteModal()" aria-label="Закрити">✕</button>
+      <h3 class="modal-title" data-i18n="modTitle">Виклик сантехніка / розрахунок</h3>
+      <p class="modal-sub" data-i18n="modSub">Залиште контакти — заявка миттєво прийде майстру в Telegram.</p>
+
+      <form class="tg-lead-form" data-source="Спливаюче вікно">
+        <div class="form-group">
+          <label data-i18n="labelName">Ваше ім'я</label>
+          <input type="text" name="name" class="form-control" data-i18n-placeholder="phModalName" placeholder="Як до вас звертатися?" />
+        </div>
+        <div class="form-group">
+          <label data-i18n="labelPhone">Номер телефону *</label>
+          <input type="tel" name="phone" class="form-control" required placeholder="+38 (0__) ___-__-__" />
+        </div>
+        <div class="form-group">
+          <label data-i18n="modLabelService">Послуга або опис завдання</label>
+          <input type="text" id="modalServiceInput" name="service" class="form-control" data-i18n-placeholder="phModalService" placeholder="Наприклад: чищення бойлера або тече кран" />
+        </div>
+        <div class="form-group">
+          <label data-i18n="modLabelAddr">Район / адреса (необов'язково)</label>
+          <input type="text" name="address" class="form-control" data-i18n-placeholder="phModalAddr" placeholder="Наприклад: Перемога-4 або Підгородне" />
+        </div>
+        <button type="submit" class="btn btn-accent form-submit" data-i18n="modBtnSubmit">Надіслати заявку</button>
+        <p class="form-status"></p>
+      </form>
+    </div>
+  </div>
+  <!-- Пульсирующая кнопка обратного звонка -->
+  <button type="button" class="callback-fab" onclick="openCallbackWidget()" aria-label="Замовити дзвінок">
+    <span class="callback-pulse"></span>
+    <span class="callback-icon">📞</span>
+  </button>
+
+  <!-- Всплывающее окошко обратного звонка -->
+  <div id="callbackPopover" class="callback-popover">
+    <button type="button" class="callback-close" onclick="closeCallbackWidget()" aria-label="Закрити">✕</button>
+    <div class="callback-title" data-i18n="cbTitle">Передзвонимо за 30 секунд!</div>
+    <p class="callback-sub" data-i18n="cbSub">Залиште номер телефону — майстер сам набере вас і відповість на всі запитання.</p>
+
+    <form class="tg-lead-form" data-source="Кнопка обратного звонка (виджет)">
+      <input type="hidden" name="name" value="Запит на дзвінок" />
+      <input type="hidden" name="service" value="Зворотний дзвінок з сайту" />
+      <div class="form-group" style="margin-bottom: 10px;">
+        <input type="tel" name="phone" class="form-control" required placeholder="+38 (0__) ___-__-__" />
+      </div>
+      <button type="submit" class="btn btn-accent form-submit" data-i18n="cbBtn">Чекаю на дзвінок</button>
+      <p class="form-status"></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
